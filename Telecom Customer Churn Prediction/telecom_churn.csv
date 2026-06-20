@@ -1,0 +1,21 @@
+Customer_ID,Gender,Senior_Citizen,Partner,Dependents,Tenure,Phone_Service,Internet_Service,Contract,Monthly_Charges,Total_Charges,Payment_Method,Support_Calls,Payment_Delay,Churn
+1001,Male,0,Yes,No,2,Yes,Fiber optic,Month-to-month,85,170,Electronic check,8,15,1
+1002,Female,0,No,No,24,Yes,DSL,One year,55,1320,Credit card,1,2,0
+1003,Male,1,No,No,5,No,Fiber optic,Month-to-month,95,475,Electronic check,7,12,1
+1004,Female,0,Yes,Yes,48,Yes,DSL,Two year,45,2160,Bank transfer,0,0,0
+1005,Male,1,No,No,3,Yes,Fiber optic,Month-to-month,90,270,Electronic check,9,18,1
+1006,Female,0,Yes,Yes,60,Yes,DSL,Two year,40,2400,Credit card,0,1,0
+1007,Male,0,Yes,Yes,36,Yes,No,One year,25,900,Bank transfer,1,0,0
+1008,Female,1,No,No,4,No,Fiber optic,Month-to-month,100,400,Electronic check,10,20,1
+1009,Male,0,No,No,8,Yes,Fiber optic,Month-to-month,75,600,Mailed check,5,8,1
+1010,Female,1,Yes,No,6,Yes,Fiber optic,Month-to-month,88,528,Electronic check,8,14,1
+1011,Male,0,Yes,Yes,72,Yes,DSL,Two year,50,3600,Credit card,0,0,0
+1012,Female,0,No,No,12,Yes,DSL,One year,60,720,Bank transfer,2,3,0
+1013,Male,1,No,No,1,No,Fiber optic,Month-to-month,105,105,Electronic check,11,22,1
+1014,Female,0,Yes,Yes,55,Yes,No,Two year,30,1650,Credit card,0,0,0
+1015,Male,0,No,No,10,Yes,Fiber optic,Month-to-month,80,800,Mailed check,6,9,1
+1016,Female,1,No,No,2,Yes,Fiber optic,Month-to-month,92,184,Electronic check,9,16,1
+1017,Male,0,Yes,Yes,40,Yes,DSL,One year,58,2320,Bank transfer,1,2,0
+1018,Female,1,No,No,7,No,Fiber optic,Month-to-month,98,686,Electronic check,8,13,1
+1019,Male,0,Yes,Yes,50,Yes,No,Two year,28,1400,Credit card,0,0,0
+1020,Female,0,No,No,9,Yes,Fiber optic,Month-to-month,78,702,Mailed check,5,10,1
